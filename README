@@ -3,13 +3,10 @@ Portage-Wexel
 
 This is my Gentoo Portage overlay.
 
-
 Adding:
 
  emerge app-eselect/eselect-repository
  eselect repository enable weuxel
  emerge --sync
 
-
 Please report problems to devel at smash-net.org
-
