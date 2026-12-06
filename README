@@ -1,37 +1,14 @@
 Portage-Wexel
 =============
 
-This is an Overlay of my general packages for Gentoo.
+This is my Gentoo Portage overlay.
 
 
-Using Layman:
+Adding:
 
-Add 
- https://raw.github.com/Weuxel/portage-weuxel/master/metadata/weuxel.xml
-to the /etc/layman/layman.cfg overlays section.
-
-Example:
- overlays  : http://www.gentoo.org/proj/en/overlays/repositories.xml
-             https://raw.github.com/Weuxel/portage-weuxel/master/metadata/weuxel.xml
-
-Now add the repository
- layman -a weuxel
-For future update of the repository use 
- layman -S to sync all repositories or
- layman -s weuxel to sync the weuxel repository
-
-
-Using local repository:
-
-Example usage:
-
- cd /usr/local/
- mkdir portage
- cd portage
- git clone git://github.com/Weuxel/portage-weuxel.git
-
-Now add the following line to /etc/make.conf
- PORTDIR_OVERLAY="/usr/local/portage/portage-weuxel"
+ emerge app-eselect/eselect-repository
+ eselect repository enable weuxel
+ emerge --sync
 
 
 Please report problems to devel at smash-net.org
