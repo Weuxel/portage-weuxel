@@ -12,6 +12,7 @@ CRATES="
 	aho-corasick@1.1.3
 	anyhow@1.0.104
 	arc-swap@1.7.1
+	async-trait@0.1.92
 	atomic-waker@1.1.2
 	base64@0.22.1
 	bitflags@2.9.1
