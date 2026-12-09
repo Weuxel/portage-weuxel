@@ -14,7 +14,7 @@ CRATES="
 	arc-swap@1.7.1
 	async-trait@0.1.92
 	atomic-waker@1.1.2
-	base64@0.22.1
+	base64@0.23.1
 	bitflags@2.9.1
 	blake2@0.10.6
 	block-buffer@0.10.4
