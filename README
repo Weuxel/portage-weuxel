@@ -1,9 +1,9 @@
-Portage-Wexel
-=============
+portage-weuxel
+==============
 
-This is my Gentoo Portage overlay.
+My Gentoo Portage overlay for various things.
 
-Adding:
+How to add:
 
  emerge app-eselect/eselect-repository
  eselect repository enable weuxel
