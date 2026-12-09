@@ -269,7 +269,7 @@ LICENSE+="
 "
 SLOT="0"
 KEYWORDS="~amd64 ~arm64 ~ppc64"
-IUSE="postgres selinux systemd test"
+IUSE="postgres redis selinux systemd test"
 RESTRICT="!test? ( test )"
 
 RDEPEND="
@@ -308,6 +308,11 @@ RDEPEND="
 	postgres? ( dev-python/psycopg:2[${PYTHON_USEDEP}] )
 	selinux? ( sec-policy/selinux-matrixd )
 	systemd? ( dev-python/python-systemd[${PYTHON_USEDEP}] )
+	redis? (
+        >=dev-python/txredisapi-1.4.12[${PYTHON_USEDEP}]
+        <dev-python/txredisapi-1.6.0[${PYTHON_USEDEP}]
+        dev-python/hiredis[${PYTHON_USEDEP}]
+    )
 "
 BDEPEND="
 	acct-user/synapse
