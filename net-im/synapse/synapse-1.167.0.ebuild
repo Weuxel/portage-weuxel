@@ -10,7 +10,7 @@ PYTHON_COMPAT=( python3_{12..14} )
 RUST_MIN_VER="1.83"
 CRATES="
 	aho-corasick@1.1.3
-	anyhow@1.0.102
+	anyhow@1.0.104
 	arc-swap@1.7.1
 	atomic-waker@1.1.2
 	base64@0.22.1
