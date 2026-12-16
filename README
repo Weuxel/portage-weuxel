@@ -9,4 +9,4 @@ How to add:
  eselect repository enable weuxel
  emerge --sync
 
-Please report problems to devel at smash-net.org
+
