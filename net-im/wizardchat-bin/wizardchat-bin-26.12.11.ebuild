@@ -23,17 +23,20 @@ RDEPEND="
     media-video/pipewire
     net-print/cups
     x11-libs/gtk+:3
-    x11-libs/libxkbcommon
+    x11-libs/libxkbcommon[X]
 "
 
 BDEPEND=""
 
-src_install() {
-    # Install precompiled application
-    dodir /usr
-    cp -a "${S}/usr/." "${ED}/usr/" || die
+QA_PREBUILT="
+    usr/bin/*
+    usr/lib/*
+"
 
-    # Install license
+src_install() {
+    dodir /usr
+    cp -a "${S}/bin" "${S}/lib" "${S}/share" "${ED}/usr/" || die
+
     insinto "/usr/share/licenses/${PF}"
-    doins LICENSE
+    doins "${S}/share/licenses/org.wizardchat.WizardChat/LICENSE"
 }
